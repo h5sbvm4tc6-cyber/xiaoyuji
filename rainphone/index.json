@@ -1,0 +1,33 @@
+{
+ "app": "RainPhone",
+ "v": 1,
+ "list": [
+  {
+   "id": "20261227-023059",
+   "t": 1798309859066,
+   "size": 57767263,
+   "raw": 112193890,
+   "img": 1,
+   "app": "2026.12.26-pc5",
+   "auto": 0,
+   "parts": [
+    {
+     "p": "rainphone/v-20261227-023059/part-000.gz",
+     "sha": "1a76c24f803c1d38d5dcd02a0ad0f5b9e3e4cbe7"
+    },
+    {
+     "p": "rainphone/v-20261227-023059/part-001.gz",
+     "sha": "3db2a2c1d6277dc88ce275b688a3593606275939"
+    },
+    {
+     "p": "rainphone/v-20261227-023059/part-002.gz",
+     "sha": "6c827abc66a18cad2e5757024fc2711a2eac0ccf"
+    },
+    {
+     "p": "rainphone/v-20261227-023059/part-003.gz",
+     "sha": "22e8517a56c397c94d26c6ad0781a2c0f1546025"
+    }
+   ]
+  }
+ ]
+}
